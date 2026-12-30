@@ -51,7 +51,7 @@ rk4-oscillator-stability/
 │   ├── fig2_energy_and_phase_space.png
 │   └── fig3_stability_regions_and_threshold.png
 ├── report/
-│   └── project2_report.pdf
+│   └── Project_2_RK4_Stability.pdf
 └── README.md
 ```
 
@@ -66,4 +66,4 @@ Running the script reproduces the console audit and regenerates all three figure
 
 ## Report
 
-The full technical report (derivations, tables, plots, and references) is available in [`report/project2_report.pdf`](report/project2_report.pdf).
+The full technical report (derivations, tables, plots, and references) is available in [`Project_2_RK4_Stability.pdf`](Project_2_RK4_Stability.pdf).
