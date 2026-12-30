@@ -2,6 +2,8 @@
 
 Independent computational study comparing three from-scratch ODE integrators—**Explicit Euler**, **kick–drift Symplectic Euler**, and **Classical RK4**—on the undamped simple harmonic oscillator ($q' = p$, $p' = -\omega^2 q$, $\omega = 1.0$, $(q_0, p_0) = (1.0, 0.0)$, $H_0 = 0.500000$) in IEEE 754 `float64` arithmetic without `scipy.integrate`.
 
+**[Read the full project report (PDF)](report/Project_2_RK4_Stability.pdf)**
+
 ## Key Results
 
 ### 1. Global Convergence Order ($T = 10.0$, $\omega = 1.0$)
